@@ -19,3 +19,7 @@ This project is an interactive Sales Dashboard created using Microsoft Excel to 
 
 ## Objective
 The objective of this project is to understand sales performance, identify trends, and support data-driven decision-making.
+
+## Dashboard Preview
+
+![Sales Dashboard](Sales%20Dashboard.png)
